@@ -1,0 +1,7 @@
+node_modules
+dist
+.git
+telas_figma
+*.pdf
+npm-debug.log
+
